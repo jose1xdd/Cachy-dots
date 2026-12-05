@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="base" x2="1" y2="1">
+      <stop stop-color="#f5f3ef"/>
+      <stop offset=".52" stop-color="#e9eef0"/>
+      <stop offset="1" stop-color="#dce8e8"/>
+    </linearGradient>
+    <linearGradient id="mist" x2="0.8" y2="1">
+      <stop stop-color="#c4dce1" stop-opacity=".84"/>
+      <stop offset=".5" stop-color="#aac8c8" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#b7c8b5" stop-opacity=".8"/>
+    </linearGradient>
+    <linearGradient id="warm" x2="1" y2=".8">
+      <stop stop-color="#edc9b7" stop-opacity=".76"/>
+      <stop offset=".58" stop-color="#e8d7c7" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#eee6d9" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fff7e7" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fff7e7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="44"/></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#base)"/>
+  <ellipse cx="1330" cy="170" rx="440" ry="300" fill="url(#glow)"/>
+  <path d="M0 760 C270 640 410 710 640 570 C880 423 1000 500 1180 380 C1390 238 1630 310 1920 145 L1920 1080 L0 1080Z" fill="url(#mist)"/>
+  <path d="M0 930 C250 800 420 840 660 705 C890 575 1050 660 1285 520 C1500 390 1685 455 1920 305 L1920 1080 L0 1080Z" fill="#9ebcba" opacity=".38"/>
+  <path d="M-70 285 C160 180 300 270 500 195 C690 125 840 190 1000 120 C1180 45 1340 130 1480 78 C1630 24 1770 105 1990 8 L1990 350 C1760 450 1595 348 1430 430 C1230 530 1040 420 850 520 C650 625 470 520 285 620 C160 690 40 650 -70 715Z" fill="url(#warm)" filter="url(#soft)"/>
+  <path d="M0 900 C245 830 423 875 595 795 C760 720 880 755 1035 690 C1220 615 1370 705 1555 625 C1710 558 1815 600 1920 552" fill="none" stroke="#f8f6ee" stroke-width="3" opacity=".55"/>
+  <path d="M0 970 C240 890 400 945 590 860 C780 775 920 825 1080 750 C1250 670 1400 760 1595 680 C1740 620 1830 655 1920 620" fill="none" stroke="#829f9e" stroke-width="2" opacity=".18"/>
+</svg>

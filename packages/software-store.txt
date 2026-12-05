@@ -1,0 +1,3 @@
+# Existing graphical store and its optional Flatpak backend.
+cachyos-packageinstaller
+flatpak

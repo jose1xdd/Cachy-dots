@@ -1,0 +1,17 @@
+{
+  "KPackageStructure": "KWin/Script",
+  "KPlugin": {
+    "Id": "cachy-dots-appgrid-sequence",
+    "Name": "Cachy-dots AppGrid sequence",
+    "Description": "Show the bottom dock with Meta, then toggle AppGrid with the next Meta press",
+    "Version": "1.0",
+    "License": "MIT",
+    "Authors": [
+      {
+        "Name": "Cachy-dots"
+      }
+    ]
+  },
+  "X-Plasma-API": "javascript",
+  "X-Plasma-MainScript": "code/main.js"
+}

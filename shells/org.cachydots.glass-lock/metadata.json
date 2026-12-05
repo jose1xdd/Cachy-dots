@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/Shell",
+  "KPlugin": {
+    "Id": "org.cachydots.glass-lock",
+    "Name": "Cachy Glass Lock Screen",
+    "Description": "Dark glass lock screen using the native Plasma authenticator",
+    "Version": "1.0",
+    "License": "GPL-2.0-or-later",
+    "Authors": [
+      {
+        "Name": "Cachy-dots"
+      }
+    ]
+  },
+  "X-Plasma-APIVersion": "2"
+}

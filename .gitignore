@@ -1,0 +1,5 @@
+# Resultados locales que no deben versionarse.
+*.log
+.DS_Store
+__pycache__/
+*.py[cod]

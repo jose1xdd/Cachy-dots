@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="workspaceCount" type="Int"><label>Cantidad de escritorios virtuales</label><default>7</default></entry>
+    <entry name="maxIcons" type="Int"><label>Máximo de iconos por escritorio</label><default>3</default></entry>
+    <entry name="showRealIcons" type="Bool"><label>Mostrar iconos de las aplicaciones</label><default>true</default></entry>
+    <entry name="showEmptyDot" type="Bool"><label>Mostrar punto en escritorios vacíos</label><default>true</default></entry>
+    <entry name="showActiveNumber" type="Bool"><label>Mostrar número si el escritorio activo está vacío</label><default>true</default></entry>
+    <entry name="showAttention" type="Bool"><label>Mostrar indicador de atención</label><default>true</default></entry>
+    <entry name="animations" type="Bool"><label>Usar transiciones suaves</label><default>true</default></entry>
+    <entry name="mouseWheel" type="Bool"><label>Cambiar escritorio con la rueda del ratón</label><default>true</default></entry>
+  </group>
+</kcfg>

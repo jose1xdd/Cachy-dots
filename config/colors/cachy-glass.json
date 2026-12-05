@@ -1,0 +1,14 @@
+{
+  "accent": "#168BFF",
+  "accentBright": "#63B8FF",
+  "glassTint": "#17283B",
+  "glassOpacity": 0.80,
+  "outlineOpacity": 0.16,
+  "primaryInk": "#F2F6FC",
+  "secondaryInk": "#C0CDDB",
+  "mutedInk": "#8499B0",
+  "darkMutedInk": "#607990",
+  "tileOpacity": 0.085,
+  "tileHoverOpacity": 0.13,
+  "tileBorderOpacity": 0.13
+}

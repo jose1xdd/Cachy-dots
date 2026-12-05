@@ -1,0 +1,6 @@
+# Paquetes opcionales. La instalación se diseñará por separado y pedirá
+# confirmación; no instalar este archivo automáticamente.
+kitty
+inter-font
+nautilus
+ddcutil

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="base" x2=".9" y2="1">
+      <stop stop-color="#111418"/>
+      <stop offset=".52" stop-color="#181b20"/>
+      <stop offset="1" stop-color="#0b0d10"/>
+    </linearGradient>
+    <linearGradient id="arc" x2=".8" y2="1">
+      <stop stop-color="#91c9ed"/>
+      <stop offset=".38" stop-color="#4d8db6"/>
+      <stop offset="1" stop-color="#243e50" stop-opacity=".12"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#5b9fc8" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#5b9fc8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="slate" x2="0" y2="1">
+      <stop stop-color="#343941" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#171a1f" stop-opacity=".08"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="78"/></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#base)"/>
+  <ellipse cx="1370" cy="570" rx="560" ry="370" fill="url(#glow)" filter="url(#blur)"/>
+  <path d="M-90 950 C250 830 470 815 685 690 C890 570 1000 480 1215 430 C1450 375 1650 460 2010 265 L2010 1140 L-90 1140Z" fill="url(#slate)"/>
+  <path d="M-60 900 C190 835 430 825 650 740 C900 643 1005 495 1230 447 C1450 400 1645 474 1980 300" fill="none" stroke="#4b525c" stroke-width="2" opacity=".45"/>
+  <path d="M-80 1010 C180 940 415 940 680 838 C930 742 1060 598 1285 560 C1505 523 1710 590 1990 430" fill="none" stroke="#30353d" stroke-width="2" opacity=".7"/>
+  <path d="M115 1080 C390 940 615 832 810 682 C1010 528 1165 348 1360 263 C1535 187 1705 212 1885 117" fill="none" stroke="url(#arc)" stroke-width="96" stroke-linecap="round" opacity=".82"/>
+  <path d="M115 1080 C390 940 615 832 810 682 C1010 528 1165 348 1360 263 C1535 187 1705 212 1885 117" fill="none" stroke="#b9e3fb" stroke-width="2" stroke-linecap="round" opacity=".52"/>
+  <circle cx="1360" cy="263" r="215" fill="url(#glow)" opacity=".7"/>
+  <path d="M0 1030 H1920" stroke="#6faed6" stroke-width="1" opacity=".2"/>
+</svg>

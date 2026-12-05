@@ -1,0 +1,10 @@
+# Mantener solo lo que realmente use el equipo.
+steam
+lutris
+heroic-games-launcher
+mangohud
+gamemode
+lib32-gamemode
+gamescope
+wine
+winetricks

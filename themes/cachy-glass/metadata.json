@@ -1,0 +1,15 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "zhelly0"
+      }
+    ],
+    "Description": "Reversal-friendly frosted Plasma surfaces adapted from Glass Panel",
+    "Id": "cachy-glass",
+    "License": "GPL-3.0",
+    "Name": "Cachy Glass",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,13 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Id": "cachy-workspace-follow",
+        "Name": "Cachy: mover y seguir escritorio",
+        "Description": "Atajos locales para mover la ventana activa y cambiar a su escritorio",
+        "Version": "1.0.0",
+        "License": "GPL-3.0-or-later"
+    },
+    "X-Plasma-API": "javascript",
+    "X-KDE-PluginInfo-Name": "cachy-workspace-follow",
+    "X-KDE-PluginInfo-Version": "1.0.0"
+}

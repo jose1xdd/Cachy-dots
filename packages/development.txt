@@ -1,0 +1,12 @@
+# Herramientas opcionales para desarrollo y validación KDE Plasma 6.
+# No se instalan automáticamente por install.sh.
+git
+spectacle
+plasma-workspace
+plasma-sdk
+kconfig
+kpackage
+qt6-declarative
+qt6-tools
+imagemagick
+shellcheck
